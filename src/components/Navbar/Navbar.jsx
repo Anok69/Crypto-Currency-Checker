@@ -26,7 +26,7 @@ const Navbar = () => {
   return (
     <div className="navbar">
       <Link to={`/`}>
-        <img src="" alt="logo" className="logo" />
+        <img src="/assets/logo.png" alt="logo" className="logo" />
       </Link>
       <ul>
         <Link to={`/`}>
@@ -42,9 +42,6 @@ const Navbar = () => {
           <option value="eur">EUR</option>
           <option value="inr">INR</option>
         </select>
-        <button>
-          Sign up<img src="" alt="sign"></img>
-        </button>
       </div>
     </div>
   );
